@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-20T23:44:52.145856+08:00",
+  "fetched_at": "2026-12-02T11:32:20.501618+08:00",
   "window_days": 7,
   "chain_totals": {
     "ai_pcb": {
@@ -7,63 +7,63 @@
       "ticker_count": 23,
       "unique_count": 23,
       "layer_count": 6,
-      "mentioned_in_window": 10
+      "mentioned_in_window": 7
     },
     "optics_cpo": {
       "title": "光通訊 / CPO · 2026 夢階段題材",
       "ticker_count": 8,
       "unique_count": 8,
       "layer_count": 2,
-      "mentioned_in_window": 5
+      "mentioned_in_window": 1
     },
     "thermal": {
       "title": "AI 散熱 · 氣冷 → 水冷 → 浸沒",
       "ticker_count": 6,
       "unique_count": 6,
       "layer_count": 2,
-      "mentioned_in_window": 4
+      "mentioned_in_window": 1
     },
     "ai_server": {
       "title": "AI 伺服器 · ODM / 系統組裝",
       "ticker_count": 9,
       "unique_count": 9,
       "layer_count": 3,
-      "mentioned_in_window": 2
+      "mentioned_in_window": 1
     },
     "connectors": {
       "title": "AI 連接器 · 高速互連 + 線束",
       "ticker_count": 4,
       "unique_count": 4,
       "layer_count": 1,
-      "mentioned_in_window": 1
+      "mentioned_in_window": 0
     },
     "passives": {
       "title": "AI 被動元件 · MLCC / 電感 / 電阻",
       "ticker_count": 6,
       "unique_count": 6,
       "layer_count": 2,
-      "mentioned_in_window": 3
+      "mentioned_in_window": 0
     },
     "hbm_memory": {
       "title": "HBM / 記憶體 · 堆疊封裝題材",
       "ticker_count": 6,
       "unique_count": 6,
       "layer_count": 2,
-      "mentioned_in_window": 4
+      "mentioned_in_window": 1
     },
     "robotics": {
       "title": "機器人 / 自動化 · 人形 + 產業自動化",
       "ticker_count": 7,
       "unique_count": 7,
       "layer_count": 2,
-      "mentioned_in_window": 3
+      "mentioned_in_window": 0
     },
     "semiconductor_eq": {
       "title": "半導體設備 · 晶圓廠資本支出鏈",
       "ticker_count": 6,
       "unique_count": 6,
       "layer_count": 2,
-      "mentioned_in_window": 4
+      "mentioned_in_window": 0
     },
     "ic_distribution": {
       "title": "IC 通路 / 零組件整合 · AI 料件集散",
@@ -75,188 +75,109 @@
   },
   "added_from_chains": [],
   "news_frequency": {
-    "0050": 70,
-    "2330": 53,
-    "3081": 28,
-    "5607": 25,
-    "3324": 19,
-    "2027": 17,
-    "4908": 16,
-    "3017": 15,
-    "6442": 12,
-    "3026": 12,
-    "6173": 12,
-    "3037": 11,
-    "2454": 11,
-    "4760": 10,
-    "3665": 10,
-    "6526": 9,
-    "2313": 8,
-    "6146": 8,
-    "2303": 7,
-    "8046": 7,
-    "3653": 7,
-    "3189": 7,
-    "2492": 7,
-    "2028": 7,
-    "3715": 7,
-    "8155": 7,
-    "3131": 6,
-    "4958": 5,
-    "2368": 5,
-    "3443": 5
+    "5607": 36,
+    "2330": 16,
+    "2383": 10,
+    "3037": 10,
+    "6213": 8,
+    "0050": 6,
+    "3443": 6,
+    "3105": 6,
+    "3189": 6,
+    "8046": 6,
+    "2368": 6,
+    "4958": 6,
+    "6274": 6,
+    "2408": 4,
+    "3017": 4,
+    "1303": 4,
+    "2886": 4,
+    "6669": 4,
+    "6588": 4,
+    "3081": 2,
+    "00878": 2,
+    "6282": 2,
+    "2367": 2,
+    "4909": 2,
+    "6443": 2,
+    "2485": 2,
+    "2313": 2,
+    "3033": 2
   },
   "missing_from_chains": [
     {
       "symbol": "5607",
       "name": "遠雄港",
-      "mentions": 25,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
-      "symbol": "2027",
-      "name": "大成鋼",
-      "mentions": 17,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
-      "symbol": "6442",
-      "name": "光聖",
-      "mentions": 12,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
-      "symbol": "4760",
-      "name": "勤凱",
-      "mentions": 10,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
-      "symbol": "6526",
-      "name": "達發",
-      "mentions": 9,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
-      "symbol": "2313",
-      "name": "華通",
-      "mentions": 8,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
-      "symbol": "3653",
-      "name": "健策",
-      "mentions": 7,
+      "mentions": 36,
       "in_portfolio": false,
       "in_chains": false
     },
     {
       "symbol": "3189",
       "name": "景碩",
-      "mentions": 7,
+      "mentions": 6,
       "in_portfolio": false,
       "in_chains": false
     },
     {
-      "symbol": "2028",
-      "name": "威致",
-      "mentions": 7,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
-      "symbol": "009816",
-      "name": "凱基台灣TOP50",
+      "symbol": "6588",
+      "name": "東典光電",
       "mentions": 4,
       "in_portfolio": false,
       "in_chains": false
     },
     {
-      "symbol": "2412",
-      "name": "中華電",
-      "mentions": 4,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
-      "symbol": "1802",
-      "name": "台玻",
-      "mentions": 4,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
-      "symbol": "2008",
-      "name": "高興昌",
-      "mentions": 4,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
-      "symbol": "3479",
-      "name": "安勤",
-      "mentions": 4,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
-      "symbol": "4977",
-      "name": "眾達-KY",
-      "mentions": 4,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
-      "symbol": "2377",
-      "name": "微星",
-      "mentions": 3,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
-      "symbol": "5347",
-      "name": "世界",
-      "mentions": 3,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
-      "symbol": "3661",
-      "name": "世芯-KY",
-      "mentions": 3,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
-      "symbol": "2493",
-      "name": "揚博",
-      "mentions": 3,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
-      "symbol": "2029",
-      "name": "盛餘",
-      "mentions": 3,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
-      "symbol": "8299",
-      "name": "群聯",
+      "symbol": "00878",
+      "name": "國泰永續高股息",
       "mentions": 2,
       "in_portfolio": false,
       "in_chains": false
     },
     {
-      "symbol": "5230",
-      "name": "雷笛克光學",
+      "symbol": "6282",
+      "name": "康舒",
+      "mentions": 2,
+      "in_portfolio": false,
+      "in_chains": false
+    },
+    {
+      "symbol": "2367",
+      "name": "燿華",
+      "mentions": 2,
+      "in_portfolio": false,
+      "in_chains": false
+    },
+    {
+      "symbol": "4909",
+      "name": "新復興",
+      "mentions": 2,
+      "in_portfolio": false,
+      "in_chains": false
+    },
+    {
+      "symbol": "6443",
+      "name": "元晶",
+      "mentions": 2,
+      "in_portfolio": false,
+      "in_chains": false
+    },
+    {
+      "symbol": "2485",
+      "name": "兆赫",
+      "mentions": 2,
+      "in_portfolio": false,
+      "in_chains": false
+    },
+    {
+      "symbol": "2313",
+      "name": "華通",
+      "mentions": 2,
+      "in_portfolio": false,
+      "in_chains": false
+    },
+    {
+      "symbol": "3033",
+      "name": "威健",
       "mentions": 2,
       "in_portfolio": false,
       "in_chains": false
