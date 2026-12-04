@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-03T16:13:10.338542+08:00",
+  "fetched_at": "2026-12-04T23:20:43.171179+08:00",
   "window_days": 7,
   "chain_totals": {
     "ai_pcb": {
@@ -21,7 +21,7 @@
       "ticker_count": 6,
       "unique_count": 6,
       "layer_count": 2,
-      "mentioned_in_window": 1
+      "mentioned_in_window": 3
     },
     "ai_server": {
       "title": "AI 伺服器 · ODM / 系統組裝",
@@ -42,7 +42,7 @@
       "ticker_count": 6,
       "unique_count": 6,
       "layer_count": 2,
-      "mentioned_in_window": 5
+      "mentioned_in_window": 6
     },
     "hbm_memory": {
       "title": "HBM / 記憶體 · 堆疊封裝題材",
@@ -63,7 +63,7 @@
       "ticker_count": 6,
       "unique_count": 6,
       "layer_count": 2,
-      "mentioned_in_window": 0
+      "mentioned_in_window": 2
     },
     "ic_distribution": {
       "title": "IC 通路 / 零組件整合 · AI 料件集散",
@@ -75,76 +75,76 @@
   },
   "added_from_chains": [],
   "news_frequency": {
-    "2330": 45,
-    "5607": 36,
-    "0050": 31,
-    "3037": 17,
-    "3081": 14,
+    "2330": 58,
+    "5607": 47,
+    "0050": 43,
+    "3081": 24,
+    "6173": 16,
+    "8155": 16,
+    "3037": 13,
+    "3715": 12,
+    "2492": 11,
+    "3026": 11,
     "2308": 10,
     "3105": 10,
-    "2317": 9,
+    "2027": 9,
     "2383": 9,
-    "6173": 9,
-    "00919": 8,
-    "1203": 8,
-    "3715": 7,
-    "2454": 6,
-    "2408": 6,
-    "2492": 6,
-    "8046": 5,
+    "3017": 9,
+    "3594": 8,
+    "8046": 8,
+    "2317": 7,
+    "3324": 7,
+    "6414": 6,
+    "6672": 6,
+    "3234": 6,
+    "2454": 5,
+    "00919": 5,
+    "6274": 5,
     "3289": 5,
-    "8155": 5,
-    "1303": 4,
-    "5347": 4,
-    "3594": 4,
-    "6414": 4,
-    "2376": 4,
-    "3260": 4,
+    "1203": 4,
     "6442": 4,
-    "3455": 4,
-    "2855": 4,
-    "6282": 4,
-    "6213": 4
+    "2408": 4,
+    "2486": 4
   },
   "missing_from_chains": [
     {
       "symbol": "5607",
       "name": "遠雄港",
-      "mentions": 36,
+      "mentions": 47,
       "in_portfolio": false,
       "in_chains": false
     },
     {
-      "symbol": "00919",
-      "name": "群益台灣精選高息",
-      "mentions": 8,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
-      "symbol": "1203",
-      "name": "味王",
-      "mentions": 8,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
-      "symbol": "5347",
-      "name": "世界",
-      "mentions": 4,
+      "symbol": "2027",
+      "name": "大成鋼",
+      "mentions": 9,
       "in_portfolio": false,
       "in_chains": false
     },
     {
       "symbol": "3594",
       "name": "磐儀",
-      "mentions": 4,
+      "mentions": 8,
       "in_portfolio": false,
       "in_chains": false
     },
     {
-      "symbol": "3260",
-      "name": "威剛",
+      "symbol": "6672",
+      "name": "騰輝電子-KY",
+      "mentions": 6,
+      "in_portfolio": false,
+      "in_chains": false
+    },
+    {
+      "symbol": "00919",
+      "name": "群益台灣精選高息",
+      "mentions": 5,
+      "in_portfolio": false,
+      "in_chains": false
+    },
+    {
+      "symbol": "1203",
+      "name": "味王",
       "mentions": 4,
       "in_portfolio": false,
       "in_chains": false
@@ -157,15 +157,29 @@
       "in_chains": false
     },
     {
-      "symbol": "3455",
-      "name": "由田",
+      "symbol": "2486",
+      "name": "一詮",
       "mentions": 4,
       "in_portfolio": false,
       "in_chains": false
     },
     {
-      "symbol": "2855",
-      "name": "統一證",
+      "symbol": "6588",
+      "name": "東典光電",
+      "mentions": 4,
+      "in_portfolio": false,
+      "in_chains": false
+    },
+    {
+      "symbol": "3714",
+      "name": "富采",
+      "mentions": 4,
+      "in_portfolio": false,
+      "in_chains": false
+    },
+    {
+      "symbol": "2436",
+      "name": "偉詮電",
       "mentions": 4,
       "in_portfolio": false,
       "in_chains": false
@@ -185,36 +199,22 @@
       "in_chains": false
     },
     {
-      "symbol": "00981A",
-      "name": "主動統一台股增長",
+      "symbol": "00878",
+      "name": "國泰永續高股息",
+      "mentions": 3,
+      "in_portfolio": false,
+      "in_chains": false
+    },
+    {
+      "symbol": "5347",
+      "name": "世界",
       "mentions": 2,
       "in_portfolio": false,
       "in_chains": false
     },
     {
-      "symbol": "6690",
-      "name": "安碁資訊",
-      "mentions": 2,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
-      "symbol": "6672",
-      "name": "騰輝電子-KY",
-      "mentions": 2,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
-      "symbol": "2367",
-      "name": "燿華",
-      "mentions": 2,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
-      "symbol": "6588",
-      "name": "東典光電",
+      "symbol": "3260",
+      "name": "威剛",
       "mentions": 2,
       "in_portfolio": false,
       "in_chains": false
