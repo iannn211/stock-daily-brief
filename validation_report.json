@@ -1,30 +1,30 @@
 {
-  "validated_at": "2026-12-15T10:48:14.626434+08:00",
-  "analysis_file": "analyses/2026-12-15.json",
-  "analysis_date": "2026-12-15",
+  "validated_at": "2026-12-16T10:44:43.236558+08:00",
+  "analysis_file": "analyses/2026-12-16.json",
+  "analysis_date": "2026-12-16",
   "analysis_model": "gemini-2.5-flash",
   "issues": [
     {
       "severity": "error",
       "category": "budget-overflow",
       "location": "budget_allocation",
-      "message": "配置加總 NT$30,000 超過預算 NT$5,000（差 NT$25,000）",
+      "message": "配置加總 NT$25,000 超過預算 NT$5,000（差 NT$20,000）",
       "context": {
         "budget": 5000,
-        "total_cost": 30000.0
+        "total_cost": 25000.0
       },
       "headline": "配置金額超過你的預算",
-      "impact": "Gemini 的 allocations 加總 NT$30,000 > 預算 NT$5,000，代表要全買得多湊 NT$25,000。",
+      "impact": "Gemini 的 allocations 加總 NT$25,000 > 預算 NT$5,000，代表要全買得多湊 NT$20,000。",
       "next_step": "若要照原建議執行，挑信心最高的幾檔，讓籃子合計不超過預算。"
     },
     {
       "severity": "warning",
       "category": "budget-unalloc-mismatch",
       "location": "budget_allocation.unallocated_twd",
-      "message": "unallocated_twd 標 NT$0，但實際預算 − 配置 = NT$-25,000",
+      "message": "unallocated_twd 標 NT$0，但實際預算 − 配置 = NT$-20,000",
       "context": {
         "claimed": 0,
-        "expected": -25000.0
+        "expected": -20000.0
       },
       "headline": "unallocated_twd 對不上",
       "impact": "Gemini 標的保留現金數字跟實際差了一些（通常是四捨五入，無害）。",

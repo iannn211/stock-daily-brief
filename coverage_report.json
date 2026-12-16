@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-15T10:40:38.403157+08:00",
+  "fetched_at": "2026-12-16T10:38:47.258233+08:00",
   "window_days": 7,
   "chain_totals": {
     "ai_pcb": {
@@ -7,7 +7,7 @@
       "ticker_count": 23,
       "unique_count": 23,
       "layer_count": 6,
-      "mentioned_in_window": 3
+      "mentioned_in_window": 4
     },
     "optics_cpo": {
       "title": "光通訊 / CPO · 2026 夢階段題材",
@@ -21,28 +21,28 @@
       "ticker_count": 6,
       "unique_count": 6,
       "layer_count": 2,
-      "mentioned_in_window": 0
+      "mentioned_in_window": 3
     },
     "ai_server": {
       "title": "AI 伺服器 · ODM / 系統組裝",
       "ticker_count": 9,
       "unique_count": 9,
       "layer_count": 3,
-      "mentioned_in_window": 1
+      "mentioned_in_window": 3
     },
     "connectors": {
       "title": "AI 連接器 · 高速互連 + 線束",
       "ticker_count": 4,
       "unique_count": 4,
       "layer_count": 1,
-      "mentioned_in_window": 0
+      "mentioned_in_window": 2
     },
     "passives": {
       "title": "AI 被動元件 · MLCC / 電感 / 電阻",
       "ticker_count": 6,
       "unique_count": 6,
       "layer_count": 2,
-      "mentioned_in_window": 0
+      "mentioned_in_window": 2
     },
     "hbm_memory": {
       "title": "HBM / 記憶體 · 堆疊封裝題材",
@@ -63,7 +63,7 @@
       "ticker_count": 6,
       "unique_count": 6,
       "layer_count": 2,
-      "mentioned_in_window": 1
+      "mentioned_in_window": 2
     },
     "ic_distribution": {
       "title": "IC 通路 / 零組件整合 · AI 料件集散",
@@ -75,41 +75,63 @@
   },
   "added_from_chains": [],
   "news_frequency": {
-    "5607": 26,
-    "2330": 10,
-    "0050": 8,
-    "3081": 6,
-    "2303": 6,
-    "3037": 6,
-    "2345": 4,
+    "5607": 49,
+    "2330": 39,
+    "0050": 30,
+    "2027": 20,
+    "3081": 9,
+    "3324": 8,
+    "3037": 7,
+    "3017": 7,
+    "3665": 6,
+    "2303": 5,
+    "3189": 5,
+    "7728": 4,
     "2465": 4,
-    "6672": 4,
-    "1303": 2,
-    "2882": 2,
-    "2881": 2,
+    "8046": 4,
+    "6241": 4,
+    "3042": 4,
+    "3149": 3,
+    "00687B": 3,
+    "3092": 3,
+    "2345": 2,
     "00919": 2,
     "00878": 2,
-    "0056": 2,
-    "00927": 2,
-    "2425": 2,
-    "6142": 2,
-    "3481": 2,
-    "3587": 2,
-    "7728": 2,
-    "3189": 2,
-    "8046": 2,
-    "3583": 2,
-    "2357": 2,
-    "3529": 2,
-    "3149": 2,
-    "6829": 2,
-    "2412": 2
+    "6672": 2,
+    "2454": 2,
+    "3711": 2,
+    "2379": 2,
+    "5274": 2,
+    "2317": 2,
+    "009800": 2,
+    "6285": 2
   },
   "missing_from_chains": [
     {
       "symbol": "5607",
       "name": "遠雄港",
-      "mentions": 26,
+      "mentions": 49,
+      "in_portfolio": false,
+      "in_chains": false
+    },
+    {
+      "symbol": "2027",
+      "name": "大成鋼",
+      "mentions": 20,
+      "in_portfolio": false,
+      "in_chains": false
+    },
+    {
+      "symbol": "3189",
+      "name": "景碩",
+      "mentions": 5,
+      "in_portfolio": false,
+      "in_chains": false
+    },
+    {
+      "symbol": "7728",
+      "name": "光焱科技",
+      "mentions": 4,
       "in_portfolio": false,
       "in_chains": false
     },
@@ -121,9 +143,16 @@
       "in_chains": false
     },
     {
-      "symbol": "6672",
-      "name": "騰輝電子-KY",
+      "symbol": "6241",
+      "name": "易通展",
       "mentions": 4,
+      "in_portfolio": false,
+      "in_chains": false
+    },
+    {
+      "symbol": "3149",
+      "name": "正達",
+      "mentions": 3,
       "in_portfolio": false,
       "in_chains": false
     },
@@ -142,71 +171,22 @@
       "in_chains": false
     },
     {
-      "symbol": "0056",
-      "name": "元大高股息",
+      "symbol": "6672",
+      "name": "騰輝電子-KY",
       "mentions": 2,
       "in_portfolio": false,
       "in_chains": false
     },
     {
-      "symbol": "00927",
-      "name": "群益半導體收益",
+      "symbol": "009800",
+      "name": "中信NASDAQ",
       "mentions": 2,
       "in_portfolio": false,
       "in_chains": false
     },
     {
-      "symbol": "2425",
-      "name": "承啟",
-      "mentions": 2,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
-      "symbol": "6142",
-      "name": "友勁",
-      "mentions": 2,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
-      "symbol": "3587",
-      "name": "閎康",
-      "mentions": 2,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
-      "symbol": "7728",
-      "name": "光焱科技",
-      "mentions": 2,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
-      "symbol": "3189",
-      "name": "景碩",
-      "mentions": 2,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
-      "symbol": "3149",
-      "name": "正達",
-      "mentions": 2,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
-      "symbol": "6829",
-      "name": "千附精密",
-      "mentions": 2,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
-      "symbol": "2412",
-      "name": "中華電",
+      "symbol": "6285",
+      "name": "啟碁",
       "mentions": 2,
       "in_portfolio": false,
       "in_chains": false
