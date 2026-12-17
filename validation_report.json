@@ -1,41 +1,83 @@
 {
-  "validated_at": "2026-12-16T10:44:43.236558+08:00",
-  "analysis_file": "analyses/2026-12-16.json",
-  "analysis_date": "2026-12-16",
-  "analysis_model": "gemini-2.5-flash",
+  "validated_at": "2026-12-17T21:55:29.615442+08:00",
+  "analysis_file": "analyses/2026-12-17.json",
+  "analysis_date": "2026-12-17",
+  "analysis_model": "gemini-2.5-flash-lite",
   "issues": [
     {
       "severity": "error",
       "category": "budget-overflow",
       "location": "budget_allocation",
-      "message": "配置加總 NT$25,000 超過預算 NT$5,000（差 NT$20,000）",
+      "message": "配置加總 NT$35,000 超過預算 NT$5,000（差 NT$30,000）",
       "context": {
         "budget": 5000,
-        "total_cost": 25000.0
+        "total_cost": 35000.0
       },
       "headline": "配置金額超過你的預算",
-      "impact": "Gemini 的 allocations 加總 NT$25,000 > 預算 NT$5,000，代表要全買得多湊 NT$20,000。",
+      "impact": "Gemini 的 allocations 加總 NT$35,000 > 預算 NT$5,000，代表要全買得多湊 NT$30,000。",
       "next_step": "若要照原建議執行，挑信心最高的幾檔，讓籃子合計不超過預算。"
     },
     {
       "severity": "warning",
       "category": "budget-unalloc-mismatch",
       "location": "budget_allocation.unallocated_twd",
-      "message": "unallocated_twd 標 NT$0，但實際預算 − 配置 = NT$-20,000",
+      "message": "unallocated_twd 標 NT$0，但實際預算 − 配置 = NT$-30,000",
       "context": {
         "claimed": 0,
-        "expected": -20000.0
+        "expected": -30000.0
       },
       "headline": "unallocated_twd 對不上",
       "impact": "Gemini 標的保留現金數字跟實際差了一些（通常是四捨五入，無害）。",
       "next_step": "忽略即可，實際下單用籃子合計。"
+    },
+    {
+      "severity": "warning",
+      "category": "pe-claim-contradicts-data",
+      "location": "opportunities[2].why",
+      "message": "6173 描述提到「昂貴/泡沫」，但實際 PE=22.5（屬於合理區） — 題材「被動元件」",
+      "context": {
+        "symbol": "6173",
+        "pe": 22.460659,
+        "tier": "fair"
+      },
+      "headline": "6173 估值 Gemini 看得太悲觀",
+      "impact": "Gemini 把 6173 當「昂貴/泡沫」敘述，但實際 PE=22.5（屬於合理區）。如果原本因此不考慮 6173，可能低估機會。",
+      "next_step": "重新評估 6173 — 估值其實還好，不必因「昂貴」這句就跳過。"
+    },
+    {
+      "severity": "warning",
+      "category": "pe-claim-contradicts-data",
+      "location": "opportunities[2].why",
+      "message": "2492 描述提到「昂貴/泡沫」，但實際 PE=21.0（屬於合理區） — 題材「被動元件」",
+      "context": {
+        "symbol": "2492",
+        "pe": 21.022728,
+        "tier": "fair"
+      },
+      "headline": "2492 估值 Gemini 看得太悲觀",
+      "impact": "Gemini 把 2492 當「昂貴/泡沫」敘述，但實際 PE=21.0（屬於合理區）。如果原本因此不考慮 2492，可能低估機會。",
+      "next_step": "重新評估 2492 — 估值其實還好，不必因「昂貴」這句就跳過。"
+    },
+    {
+      "severity": "warning",
+      "category": "pe-claim-contradicts-data",
+      "location": "opportunities[3].why",
+      "message": "3324 描述提到「昂貴/泡沫」，但實際 PE=20.1（屬於合理區） — 題材「AI 伺服器 / 散熱」",
+      "context": {
+        "symbol": "3324",
+        "pe": 20.102491,
+        "tier": "fair"
+      },
+      "headline": "3324 估值 Gemini 看得太悲觀",
+      "impact": "Gemini 把 3324 當「昂貴/泡沫」敘述，但實際 PE=20.1（屬於合理區）。如果原本因此不考慮 3324，可能低估機會。",
+      "next_step": "重新評估 3324 — 估值其實還好，不必因「昂貴」這句就跳過。"
     }
   ],
   "summary": {
     "errors": 1,
-    "warnings": 1,
+    "warnings": 4,
     "infos": 0,
-    "total": 2,
+    "total": 5,
     "suppressed": 0
   }
 }

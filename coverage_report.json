@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T10:38:47.258233+08:00",
+  "fetched_at": "2026-12-17T21:45:28.428460+08:00",
   "window_days": 7,
   "chain_totals": {
     "ai_pcb": {
@@ -7,14 +7,14 @@
       "ticker_count": 23,
       "unique_count": 23,
       "layer_count": 6,
-      "mentioned_in_window": 4
+      "mentioned_in_window": 6
     },
     "optics_cpo": {
       "title": "光通訊 / CPO · 2026 夢階段題材",
       "ticker_count": 8,
       "unique_count": 8,
       "layer_count": 2,
-      "mentioned_in_window": 1
+      "mentioned_in_window": 3
     },
     "thermal": {
       "title": "AI 散熱 · 氣冷 → 水冷 → 浸沒",
@@ -28,7 +28,7 @@
       "ticker_count": 9,
       "unique_count": 9,
       "layer_count": 3,
-      "mentioned_in_window": 3
+      "mentioned_in_window": 5
     },
     "connectors": {
       "title": "AI 連接器 · 高速互連 + 線束",
@@ -42,7 +42,7 @@
       "ticker_count": 6,
       "unique_count": 6,
       "layer_count": 2,
-      "mentioned_in_window": 2
+      "mentioned_in_window": 5
     },
     "hbm_memory": {
       "title": "HBM / 記憶體 · 堆疊封裝題材",
@@ -56,7 +56,7 @@
       "ticker_count": 7,
       "unique_count": 7,
       "layer_count": 2,
-      "mentioned_in_window": 0
+      "mentioned_in_window": 1
     },
     "semiconductor_eq": {
       "title": "半導體設備 · 晶圓廠資本支出鏈",
@@ -70,61 +70,75 @@
       "ticker_count": 3,
       "unique_count": 3,
       "layer_count": 1,
-      "mentioned_in_window": 1
+      "mentioned_in_window": 2
     }
   },
   "added_from_chains": [],
   "news_frequency": {
-    "5607": 49,
-    "2330": 39,
-    "0050": 30,
-    "2027": 20,
-    "3081": 9,
-    "3324": 8,
+    "2330": 315,
+    "0050": 303,
+    "3081": 223,
+    "3017": 219,
+    "5607": 57,
+    "2027": 16,
+    "3324": 12,
+    "6669": 11,
+    "00919": 10,
+    "2303": 9,
+    "3189": 8,
+    "1217": 8,
+    "2492": 8,
     "3037": 7,
-    "3017": 7,
-    "3665": 6,
-    "2303": 5,
-    "3189": 5,
+    "5274": 7,
+    "6173": 7,
+    "3665": 7,
+    "8046": 6,
+    "2454": 6,
+    "2317": 6,
+    "3042": 6,
+    "2379": 5,
     "7728": 4,
-    "2465": 4,
-    "8046": 4,
-    "6241": 4,
-    "3042": 4,
-    "3149": 3,
-    "00687B": 3,
-    "3092": 3,
-    "2345": 2,
-    "00919": 2,
-    "00878": 2,
-    "6672": 2,
-    "2454": 2,
-    "3711": 2,
-    "2379": 2,
-    "5274": 2,
-    "2317": 2,
-    "009800": 2,
-    "6285": 2
+    "3661": 4,
+    "3443": 4,
+    "3702": 4,
+    "6442": 4,
+    "2465": 3,
+    "3026": 3,
+    "3715": 3
   },
   "missing_from_chains": [
     {
       "symbol": "5607",
       "name": "遠雄港",
-      "mentions": 49,
+      "mentions": 57,
       "in_portfolio": false,
       "in_chains": false
     },
     {
       "symbol": "2027",
       "name": "大成鋼",
-      "mentions": 20,
+      "mentions": 16,
+      "in_portfolio": false,
+      "in_chains": false
+    },
+    {
+      "symbol": "00919",
+      "name": "群益台灣精選高息",
+      "mentions": 10,
       "in_portfolio": false,
       "in_chains": false
     },
     {
       "symbol": "3189",
       "name": "景碩",
-      "mentions": 5,
+      "mentions": 8,
+      "in_portfolio": false,
+      "in_chains": false
+    },
+    {
+      "symbol": "1217",
+      "name": "愛之味",
+      "mentions": 8,
       "in_portfolio": false,
       "in_chains": false
     },
@@ -136,30 +150,23 @@
       "in_chains": false
     },
     {
+      "symbol": "3661",
+      "name": "世芯-KY",
+      "mentions": 4,
+      "in_portfolio": false,
+      "in_chains": false
+    },
+    {
+      "symbol": "6442",
+      "name": "光聖",
+      "mentions": 4,
+      "in_portfolio": false,
+      "in_chains": false
+    },
+    {
       "symbol": "2465",
       "name": "麗臺",
-      "mentions": 4,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
-      "symbol": "6241",
-      "name": "易通展",
-      "mentions": 4,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
-      "symbol": "3149",
-      "name": "正達",
       "mentions": 3,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
-      "symbol": "00919",
-      "name": "群益台灣精選高息",
-      "mentions": 2,
       "in_portfolio": false,
       "in_chains": false
     },
@@ -178,15 +185,43 @@
       "in_chains": false
     },
     {
-      "symbol": "009800",
-      "name": "中信NASDAQ",
+      "symbol": "3149",
+      "name": "正達",
       "mentions": 2,
       "in_portfolio": false,
       "in_chains": false
     },
     {
-      "symbol": "6285",
-      "name": "啟碁",
+      "symbol": "2344",
+      "name": "華邦電",
+      "mentions": 2,
+      "in_portfolio": false,
+      "in_chains": false
+    },
+    {
+      "symbol": "2849",
+      "name": "安泰銀",
+      "mentions": 2,
+      "in_portfolio": false,
+      "in_chains": false
+    },
+    {
+      "symbol": "4526",
+      "name": "東台",
+      "mentions": 2,
+      "in_portfolio": false,
+      "in_chains": false
+    },
+    {
+      "symbol": "6148",
+      "name": "驊宏資",
+      "mentions": 2,
+      "in_portfolio": false,
+      "in_chains": false
+    },
+    {
+      "symbol": "6241",
+      "name": "易通展",
       "mentions": 2,
       "in_portfolio": false,
       "in_chains": false
