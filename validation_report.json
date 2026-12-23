@@ -1,44 +1,30 @@
 {
-  "validated_at": "2026-12-22T22:45:53.772357+08:00",
-  "analysis_file": "analyses/2026-12-22.json",
-  "analysis_date": "2026-12-22",
+  "validated_at": "2026-12-23T22:28:22.616848+08:00",
+  "analysis_file": "analyses/2026-12-23.json",
+  "analysis_date": "2026-12-23",
   "analysis_model": "gemini-2.5-flash-lite",
   "issues": [
     {
       "severity": "error",
-      "category": "ticker-name-mismatch",
-      "location": "budget_allocation.allocations[5]",
-      "message": "代號 00687B 本站記錄為「國泰20年美債」，Gemini 標成「台股長天期美債 ETF」— 可能 Gemini 記錯了",
-      "context": {
-        "symbol": "00687B",
-        "claimed": "台股長天期美債 ETF",
-        "actual": "國泰20年美債"
-      },
-      "headline": "00687B 股名標錯（不影響決策）",
-      "impact": "代號 00687B 本站記錄是「國泰20年美債」，Gemini 寫成「台股長天期美債 ETF」— 純粹名字標錯。代號正確，題材分析、基本面數字都是對著 00687B 這檔走的。",
-      "next_step": "不用處理。就把 Gemini 寫的「台股長天期美債 ETF」當成「國泰20年美債」看就好。"
-    },
-    {
-      "severity": "error",
       "category": "budget-overflow",
       "location": "budget_allocation",
-      "message": "配置加總 NT$30,000 超過預算 NT$5,000（差 NT$25,000）",
+      "message": "配置加總 NT$35,000 超過預算 NT$5,000（差 NT$30,000）",
       "context": {
         "budget": 5000,
-        "total_cost": 30000.0
+        "total_cost": 35000.0
       },
       "headline": "配置金額超過你的預算",
-      "impact": "Gemini 的 allocations 加總 NT$30,000 > 預算 NT$5,000，代表要全買得多湊 NT$25,000。",
+      "impact": "Gemini 的 allocations 加總 NT$35,000 > 預算 NT$5,000，代表要全買得多湊 NT$30,000。",
       "next_step": "若要照原建議執行，挑信心最高的幾檔，讓籃子合計不超過預算。"
     },
     {
       "severity": "warning",
       "category": "budget-unalloc-mismatch",
       "location": "budget_allocation.unallocated_twd",
-      "message": "unallocated_twd 標 NT$0，但實際預算 − 配置 = NT$-25,000",
+      "message": "unallocated_twd 標 NT$0，但實際預算 − 配置 = NT$-30,000",
       "context": {
         "claimed": 0,
-        "expected": -25000.0
+        "expected": -30000.0
       },
       "headline": "unallocated_twd 對不上",
       "impact": "Gemini 標的保留現金數字跟實際差了一些（通常是四捨五入，無害）。",
@@ -46,38 +32,56 @@
     },
     {
       "severity": "warning",
-      "category": "pe-claim-contradicts-data",
-      "location": "opportunities[1].why",
-      "message": "8155 描述提到「昂貴/泡沫」，但實際 PE=13.8（屬於合理區） — 題材「AI Load Board 潛力股」",
-      "context": {
-        "symbol": "8155",
-        "pe": 13.825275,
-        "tier": "cheap"
-      },
-      "headline": "8155 估值 Gemini 看得太悲觀",
-      "impact": "Gemini 把 8155 當「昂貴/泡沫」敘述，但實際 PE=13.8（屬於合理區）。如果原本因此不考慮 8155，可能低估機會。",
-      "next_step": "重新評估 8155 — 估值其實還好，不必因「昂貴」這句就跳過。"
-    },
-    {
-      "severity": "warning",
       "category": "theme-industry-mismatch",
-      "location": "opportunities[0].lead_stocks[0]",
-      "message": "題材「AI 伺服器高速傳輸線束」的 lead stock 3665 (貿聯-KY) 產業標為「Electrical Equipment & Parts」；supply_chains 登記的角色為「connectors 連接器 / 纜線 NVIDIA GB200 高速線束、隱形冠軍」— 跟題材看起來不符，請人工確認（可能 Gemini 劃錯，也可能資料源標籤過時）",
+      "location": "opportunities[2].lead_stocks[0]",
+      "message": "題材「AI 連接器 / 高速傳輸」的 lead stock 3665 (貿聯-KY) 產業標為「Electrical Equipment & Parts」；supply_chains 登記的角色為「connectors 連接器 / 纜線 NVIDIA GB200 高速線束、隱形冠軍」— 跟題材看起來不符，請人工確認（可能 Gemini 劃錯，也可能資料源標籤過時）",
       "context": {
         "symbol": "3665",
-        "theme": "AI 伺服器高速傳輸線束",
+        "theme": "AI 連接器 / 高速傳輸",
         "industry": "Electrical Equipment & Parts",
         "sector": "Industrials",
         "sc_roles": "connectors 連接器 / 纜線 NVIDIA GB200 高速線束、隱形冠軍"
       },
       "headline": "3665 貿聯-KY 被放錯題材",
-      "impact": "Gemini 把 3665 列為「AI 伺服器高速傳輸線束」的 lead stock，但這檔實際做的是「connectors 連接器 / 纜線 NVIDIA GB200 高速線束、隱形冠軍」— 跟題材不是同一回事。如果你原本因為「AI 伺服器高速傳輸線束」這個題材想買 3665，這個理由不成立。",
-      "next_step": "想布局「AI 伺服器高速傳輸線束」→ 同題材的 （同題材無其他 lead，需要另找） 才是真的相關股。\n想買 3665 貿聯-KY → 要從它真正的業務角度（connectors 連接器 / 纜線 NVIDIA GB200 高速線束、隱形冠軍）去找對的題材，不是用「AI 伺服器高速傳輸線束」當理由。"
+      "impact": "Gemini 把 3665 列為「AI 連接器 / 高速傳輸」的 lead stock，但這檔實際做的是「connectors 連接器 / 纜線 NVIDIA GB200 高速線束、隱形冠軍」— 跟題材不是同一回事。如果你原本因為「AI 連接器 / 高速傳輸」這個題材想買 3665，這個理由不成立。",
+      "next_step": "想布局「AI 連接器 / 高速傳輸」→ 同題材的 6269 台郡、3092 鴻碩 才是真的相關股。\n想買 3665 貿聯-KY → 要從它真正的業務角度（connectors 連接器 / 纜線 NVIDIA GB200 高速線束、隱形冠軍）去找對的題材，不是用「AI 連接器 / 高速傳輸」當理由。"
+    },
+    {
+      "severity": "warning",
+      "category": "theme-industry-mismatch",
+      "location": "opportunities[2].lead_stocks[2]",
+      "message": "題材「AI 連接器 / 高速傳輸」的 lead stock 3092 (鴻碩) 產業標為「Electrical Equipment & Parts」；supply_chains 登記的角色為「connectors 連接器 / 纜線 車用 / 工業連接器小型股」— 跟題材看起來不符，請人工確認（可能 Gemini 劃錯，也可能資料源標籤過時）",
+      "context": {
+        "symbol": "3092",
+        "theme": "AI 連接器 / 高速傳輸",
+        "industry": "Electrical Equipment & Parts",
+        "sector": "Industrials",
+        "sc_roles": "connectors 連接器 / 纜線 車用 / 工業連接器小型股"
+      },
+      "headline": "3092 鴻碩 被放錯題材",
+      "impact": "Gemini 把 3092 列為「AI 連接器 / 高速傳輸」的 lead stock，但這檔實際做的是「connectors 連接器 / 纜線 車用 / 工業連接器小型股」— 跟題材不是同一回事。如果你原本因為「AI 連接器 / 高速傳輸」這個題材想買 3092，這個理由不成立。",
+      "next_step": "想布局「AI 連接器 / 高速傳輸」→ 同題材的 3665 貿聯-KY、6269 台郡 才是真的相關股。\n想買 3092 鴻碩 → 要從它真正的業務角度（connectors 連接器 / 纜線 車用 / 工業連接器小型股）去找對的題材，不是用「AI 連接器 / 高速傳輸」當理由。"
+    },
+    {
+      "severity": "warning",
+      "category": "theme-industry-mismatch",
+      "location": "opportunities[3].lead_stocks[2]",
+      "message": "題材「高階被動元件」的 lead stock 6146 (耕興) 產業標為「Specialty Business Services」；supply_chains 登記的角色為「semiconductor_eq 晶圓廠工程 半導體認證實驗室、冷門小型」— 跟題材看起來不符，請人工確認（可能 Gemini 劃錯，也可能資料源標籤過時）",
+      "context": {
+        "symbol": "6146",
+        "theme": "高階被動元件",
+        "industry": "Specialty Business Services",
+        "sector": "Industrials",
+        "sc_roles": "semiconductor_eq 晶圓廠工程 半導體認證實驗室、冷門小型"
+      },
+      "headline": "6146 耕興 被放錯題材",
+      "impact": "Gemini 把 6146 列為「高階被動元件」的 lead stock，但這檔實際做的是「semiconductor_eq 晶圓廠工程 半導體認證實驗室、冷門小型」— 跟題材不是同一回事。如果你原本因為「高階被動元件」這個題材想買 6146，這個理由不成立。",
+      "next_step": "想布局「高階被動元件」→ 同題材的 6173 信昌電、2492 華新科 才是真的相關股。\n想買 6146 耕興 → 要從它真正的業務角度（semiconductor_eq 晶圓廠工程 半導體認證實驗室、冷門小型）去找對的題材，不是用「高階被動元件」當理由。"
     }
   ],
   "summary": {
-    "errors": 2,
-    "warnings": 3,
+    "errors": 1,
+    "warnings": 4,
     "infos": 0,
     "total": 5,
     "suppressed": 0
