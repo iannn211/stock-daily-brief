@@ -1,30 +1,30 @@
 {
-  "validated_at": "2026-12-23T22:28:22.616848+08:00",
-  "analysis_file": "analyses/2026-12-23.json",
-  "analysis_date": "2026-12-23",
-  "analysis_model": "gemini-2.5-flash-lite",
+  "validated_at": "2026-12-24T22:28:26.759084+08:00",
+  "analysis_file": "analyses/2026-12-24.json",
+  "analysis_date": "2026-12-24",
+  "analysis_model": "gemini-2.5-flash",
   "issues": [
     {
       "severity": "error",
       "category": "budget-overflow",
       "location": "budget_allocation",
-      "message": "配置加總 NT$35,000 超過預算 NT$5,000（差 NT$30,000）",
+      "message": "配置加總 NT$30,000 超過預算 NT$5,000（差 NT$25,000）",
       "context": {
         "budget": 5000,
-        "total_cost": 35000.0
+        "total_cost": 30000.0
       },
       "headline": "配置金額超過你的預算",
-      "impact": "Gemini 的 allocations 加總 NT$35,000 > 預算 NT$5,000，代表要全買得多湊 NT$30,000。",
+      "impact": "Gemini 的 allocations 加總 NT$30,000 > 預算 NT$5,000，代表要全買得多湊 NT$25,000。",
       "next_step": "若要照原建議執行，挑信心最高的幾檔，讓籃子合計不超過預算。"
     },
     {
       "severity": "warning",
       "category": "budget-unalloc-mismatch",
       "location": "budget_allocation.unallocated_twd",
-      "message": "unallocated_twd 標 NT$0，但實際預算 − 配置 = NT$-30,000",
+      "message": "unallocated_twd 標 NT$0，但實際預算 − 配置 = NT$-25,000",
       "context": {
         "claimed": 0,
-        "expected": -30000.0
+        "expected": -25000.0
       },
       "headline": "unallocated_twd 對不上",
       "impact": "Gemini 標的保留現金數字跟實際差了一些（通常是四捨五入，無害）。",
@@ -34,56 +34,40 @@
       "severity": "warning",
       "category": "theme-industry-mismatch",
       "location": "opportunities[2].lead_stocks[0]",
-      "message": "題材「AI 連接器 / 高速傳輸」的 lead stock 3665 (貿聯-KY) 產業標為「Electrical Equipment & Parts」；supply_chains 登記的角色為「connectors 連接器 / 纜線 NVIDIA GB200 高速線束、隱形冠軍」— 跟題材看起來不符，請人工確認（可能 Gemini 劃錯，也可能資料源標籤過時）",
+      "message": "題材「AI 高速連接器與線束」的 lead stock 3665 (貿聯-KY (hidden)) 產業標為「Electrical Equipment & Parts」；supply_chains 登記的角色為「connectors 連接器 / 纜線 NVIDIA GB200 高速線束、隱形冠軍」— 跟題材看起來不符，請人工確認（可能 Gemini 劃錯，也可能資料源標籤過時）",
       "context": {
         "symbol": "3665",
-        "theme": "AI 連接器 / 高速傳輸",
+        "theme": "AI 高速連接器與線束",
         "industry": "Electrical Equipment & Parts",
         "sector": "Industrials",
         "sc_roles": "connectors 連接器 / 纜線 NVIDIA GB200 高速線束、隱形冠軍"
       },
-      "headline": "3665 貿聯-KY 被放錯題材",
-      "impact": "Gemini 把 3665 列為「AI 連接器 / 高速傳輸」的 lead stock，但這檔實際做的是「connectors 連接器 / 纜線 NVIDIA GB200 高速線束、隱形冠軍」— 跟題材不是同一回事。如果你原本因為「AI 連接器 / 高速傳輸」這個題材想買 3665，這個理由不成立。",
-      "next_step": "想布局「AI 連接器 / 高速傳輸」→ 同題材的 6269 台郡、3092 鴻碩 才是真的相關股。\n想買 3665 貿聯-KY → 要從它真正的業務角度（connectors 連接器 / 纜線 NVIDIA GB200 高速線束、隱形冠軍）去找對的題材，不是用「AI 連接器 / 高速傳輸」當理由。"
+      "headline": "3665 貿聯-KY (hidden) 被放錯題材",
+      "impact": "Gemini 把 3665 列為「AI 高速連接器與線束」的 lead stock，但這檔實際做的是「connectors 連接器 / 纜線 NVIDIA GB200 高速線束、隱形冠軍」— 跟題材不是同一回事。如果你原本因為「AI 高速連接器與線束」這個題材想買 3665，這個理由不成立。",
+      "next_step": "想布局「AI 高速連接器與線束」→ 同題材的 3092 鴻碩 (hidden) 才是真的相關股。\n想買 3665 貿聯-KY (hidden) → 要從它真正的業務角度（connectors 連接器 / 纜線 NVIDIA GB200 高速線束、隱形冠軍）去找對的題材，不是用「AI 高速連接器與線束」當理由。"
     },
     {
       "severity": "warning",
       "category": "theme-industry-mismatch",
-      "location": "opportunities[2].lead_stocks[2]",
-      "message": "題材「AI 連接器 / 高速傳輸」的 lead stock 3092 (鴻碩) 產業標為「Electrical Equipment & Parts」；supply_chains 登記的角色為「connectors 連接器 / 纜線 車用 / 工業連接器小型股」— 跟題材看起來不符，請人工確認（可能 Gemini 劃錯，也可能資料源標籤過時）",
+      "location": "opportunities[2].lead_stocks[1]",
+      "message": "題材「AI 高速連接器與線束」的 lead stock 3092 (鴻碩 (hidden)) 產業標為「Electrical Equipment & Parts」；supply_chains 登記的角色為「connectors 連接器 / 纜線 車用 / 工業連接器小型股」— 跟題材看起來不符，請人工確認（可能 Gemini 劃錯，也可能資料源標籤過時）",
       "context": {
         "symbol": "3092",
-        "theme": "AI 連接器 / 高速傳輸",
+        "theme": "AI 高速連接器與線束",
         "industry": "Electrical Equipment & Parts",
         "sector": "Industrials",
         "sc_roles": "connectors 連接器 / 纜線 車用 / 工業連接器小型股"
       },
-      "headline": "3092 鴻碩 被放錯題材",
-      "impact": "Gemini 把 3092 列為「AI 連接器 / 高速傳輸」的 lead stock，但這檔實際做的是「connectors 連接器 / 纜線 車用 / 工業連接器小型股」— 跟題材不是同一回事。如果你原本因為「AI 連接器 / 高速傳輸」這個題材想買 3092，這個理由不成立。",
-      "next_step": "想布局「AI 連接器 / 高速傳輸」→ 同題材的 3665 貿聯-KY、6269 台郡 才是真的相關股。\n想買 3092 鴻碩 → 要從它真正的業務角度（connectors 連接器 / 纜線 車用 / 工業連接器小型股）去找對的題材，不是用「AI 連接器 / 高速傳輸」當理由。"
-    },
-    {
-      "severity": "warning",
-      "category": "theme-industry-mismatch",
-      "location": "opportunities[3].lead_stocks[2]",
-      "message": "題材「高階被動元件」的 lead stock 6146 (耕興) 產業標為「Specialty Business Services」；supply_chains 登記的角色為「semiconductor_eq 晶圓廠工程 半導體認證實驗室、冷門小型」— 跟題材看起來不符，請人工確認（可能 Gemini 劃錯，也可能資料源標籤過時）",
-      "context": {
-        "symbol": "6146",
-        "theme": "高階被動元件",
-        "industry": "Specialty Business Services",
-        "sector": "Industrials",
-        "sc_roles": "semiconductor_eq 晶圓廠工程 半導體認證實驗室、冷門小型"
-      },
-      "headline": "6146 耕興 被放錯題材",
-      "impact": "Gemini 把 6146 列為「高階被動元件」的 lead stock，但這檔實際做的是「semiconductor_eq 晶圓廠工程 半導體認證實驗室、冷門小型」— 跟題材不是同一回事。如果你原本因為「高階被動元件」這個題材想買 6146，這個理由不成立。",
-      "next_step": "想布局「高階被動元件」→ 同題材的 6173 信昌電、2492 華新科 才是真的相關股。\n想買 6146 耕興 → 要從它真正的業務角度（semiconductor_eq 晶圓廠工程 半導體認證實驗室、冷門小型）去找對的題材，不是用「高階被動元件」當理由。"
+      "headline": "3092 鴻碩 (hidden) 被放錯題材",
+      "impact": "Gemini 把 3092 列為「AI 高速連接器與線束」的 lead stock，但這檔實際做的是「connectors 連接器 / 纜線 車用 / 工業連接器小型股」— 跟題材不是同一回事。如果你原本因為「AI 高速連接器與線束」這個題材想買 3092，這個理由不成立。",
+      "next_step": "想布局「AI 高速連接器與線束」→ 同題材的 3665 貿聯-KY (hidden) 才是真的相關股。\n想買 3092 鴻碩 (hidden) → 要從它真正的業務角度（connectors 連接器 / 纜線 車用 / 工業連接器小型股）去找對的題材，不是用「AI 高速連接器與線束」當理由。"
     }
   ],
   "summary": {
     "errors": 1,
-    "warnings": 4,
+    "warnings": 3,
     "infos": 0,
-    "total": 5,
+    "total": 4,
     "suppressed": 0
   }
 }
