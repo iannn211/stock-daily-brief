@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-24T22:20:54.674327+08:00",
+  "fetched_at": "2026-12-25T22:16:55.799608+08:00",
   "window_days": 7,
   "chain_totals": {
     "ai_pcb": {
@@ -14,7 +14,7 @@
       "ticker_count": 8,
       "unique_count": 8,
       "layer_count": 2,
-      "mentioned_in_window": 6
+      "mentioned_in_window": 7
     },
     "thermal": {
       "title": "AI 散熱 · 氣冷 → 水冷 → 浸沒",
@@ -63,7 +63,7 @@
       "ticker_count": 6,
       "unique_count": 6,
       "layer_count": 2,
-      "mentioned_in_window": 5
+      "mentioned_in_window": 4
     },
     "ic_distribution": {
       "title": "IC 通路 / 零組件整合 · AI 料件集散",
@@ -75,63 +75,56 @@
   },
   "added_from_chains": [],
   "news_frequency": {
-    "2330": 106,
-    "5607": 82,
-    "0050": 77,
-    "3081": 43,
-    "2027": 34,
-    "6173": 30,
-    "3665": 28,
-    "3324": 24,
-    "3017": 20,
-    "2317": 18,
+    "2330": 109,
+    "0050": 75,
+    "5607": 72,
+    "3081": 41,
+    "2027": 40,
+    "3665": 31,
+    "3017": 24,
+    "6173": 24,
+    "3324": 19,
     "6414": 18,
-    "0056": 16,
-    "3715": 16,
-    "3037": 15,
-    "00919": 14,
-    "2454": 14,
-    "6669": 14,
     "3026": 14,
-    "2327": 13,
+    "0056": 13,
+    "3037": 13,
+    "2454": 12,
+    "8155": 12,
     "6526": 11,
-    "8155": 11,
-    "5274": 10,
-    "3363": 10,
-    "2303": 9,
-    "2492": 9,
-    "3042": 9,
-    "3661": 8,
-    "3338": 8,
-    "3105": 7,
-    "3231": 7
+    "2317": 11,
+    "3042": 11,
+    "3715": 11,
+    "00919": 10,
+    "6669": 9,
+    "3338": 9,
+    "2028": 8,
+    "2368": 8,
+    "3363": 8,
+    "4979": 7,
+    "2327": 7,
+    "2303": 6,
+    "3653": 6,
+    "3661": 6
   },
   "missing_from_chains": [
     {
       "symbol": "5607",
       "name": "遠雄港",
-      "mentions": 82,
+      "mentions": 72,
       "in_portfolio": false,
       "in_chains": false
     },
     {
       "symbol": "2027",
       "name": "大成鋼",
-      "mentions": 34,
+      "mentions": 40,
       "in_portfolio": false,
       "in_chains": false
     },
     {
       "symbol": "0056",
       "name": "元大高股息",
-      "mentions": 16,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
-      "symbol": "00919",
-      "name": "群益台灣精選高息",
-      "mentions": 14,
+      "mentions": 13,
       "in_portfolio": false,
       "in_chains": false
     },
@@ -143,30 +136,37 @@
       "in_chains": false
     },
     {
+      "symbol": "00919",
+      "name": "群益台灣精選高息",
+      "mentions": 10,
+      "in_portfolio": false,
+      "in_chains": false
+    },
+    {
+      "symbol": "2028",
+      "name": "威致",
+      "mentions": 8,
+      "in_portfolio": false,
+      "in_chains": false
+    },
+    {
+      "symbol": "3653",
+      "name": "健策",
+      "mentions": 6,
+      "in_portfolio": false,
+      "in_chains": false
+    },
+    {
       "symbol": "3661",
       "name": "世芯-KY",
-      "mentions": 8,
+      "mentions": 6,
       "in_portfolio": false,
       "in_chains": false
     },
     {
       "symbol": "3189",
       "name": "景碩",
-      "mentions": 6,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
-      "symbol": "6442",
-      "name": "光聖",
       "mentions": 5,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
-      "symbol": "1217",
-      "name": "愛之味",
-      "mentions": 4,
       "in_portfolio": false,
       "in_chains": false
     },
@@ -178,8 +178,15 @@
       "in_chains": false
     },
     {
-      "symbol": "2028",
-      "name": "威致",
+      "symbol": "3015",
+      "name": "全漢",
+      "mentions": 4,
+      "in_portfolio": false,
+      "in_chains": false
+    },
+    {
+      "symbol": "3067",
+      "name": "全域",
       "mentions": 4,
       "in_portfolio": false,
       "in_chains": false
@@ -188,6 +195,13 @@
       "symbol": "1218",
       "name": "泰山",
       "mentions": 4,
+      "in_portfolio": false,
+      "in_chains": false
+    },
+    {
+      "symbol": "00878",
+      "name": "國泰永續高股息",
+      "mentions": 3,
       "in_portfolio": false,
       "in_chains": false
     },
@@ -202,6 +216,13 @@
       "symbol": "2065",
       "name": "世豐",
       "mentions": 3,
+      "in_portfolio": false,
+      "in_chains": false
+    },
+    {
+      "symbol": "6432",
+      "name": "今展科",
+      "mentions": 2,
       "in_portfolio": false,
       "in_chains": false
     }

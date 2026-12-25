@@ -1,7 +1,7 @@
 {
-  "validated_at": "2026-12-24T22:28:26.759084+08:00",
-  "analysis_file": "analyses/2026-12-24.json",
-  "analysis_date": "2026-12-24",
+  "validated_at": "2026-12-25T22:20:57.474093+08:00",
+  "analysis_file": "analyses/2026-12-25.json",
+  "analysis_date": "2026-12-25",
   "analysis_model": "gemini-2.5-flash",
   "issues": [
     {
@@ -29,45 +29,13 @@
       "headline": "unallocated_twd 對不上",
       "impact": "Gemini 標的保留現金數字跟實際差了一些（通常是四捨五入，無害）。",
       "next_step": "忽略即可，實際下單用籃子合計。"
-    },
-    {
-      "severity": "warning",
-      "category": "theme-industry-mismatch",
-      "location": "opportunities[2].lead_stocks[0]",
-      "message": "題材「AI 高速連接器與線束」的 lead stock 3665 (貿聯-KY (hidden)) 產業標為「Electrical Equipment & Parts」；supply_chains 登記的角色為「connectors 連接器 / 纜線 NVIDIA GB200 高速線束、隱形冠軍」— 跟題材看起來不符，請人工確認（可能 Gemini 劃錯，也可能資料源標籤過時）",
-      "context": {
-        "symbol": "3665",
-        "theme": "AI 高速連接器與線束",
-        "industry": "Electrical Equipment & Parts",
-        "sector": "Industrials",
-        "sc_roles": "connectors 連接器 / 纜線 NVIDIA GB200 高速線束、隱形冠軍"
-      },
-      "headline": "3665 貿聯-KY (hidden) 被放錯題材",
-      "impact": "Gemini 把 3665 列為「AI 高速連接器與線束」的 lead stock，但這檔實際做的是「connectors 連接器 / 纜線 NVIDIA GB200 高速線束、隱形冠軍」— 跟題材不是同一回事。如果你原本因為「AI 高速連接器與線束」這個題材想買 3665，這個理由不成立。",
-      "next_step": "想布局「AI 高速連接器與線束」→ 同題材的 3092 鴻碩 (hidden) 才是真的相關股。\n想買 3665 貿聯-KY (hidden) → 要從它真正的業務角度（connectors 連接器 / 纜線 NVIDIA GB200 高速線束、隱形冠軍）去找對的題材，不是用「AI 高速連接器與線束」當理由。"
-    },
-    {
-      "severity": "warning",
-      "category": "theme-industry-mismatch",
-      "location": "opportunities[2].lead_stocks[1]",
-      "message": "題材「AI 高速連接器與線束」的 lead stock 3092 (鴻碩 (hidden)) 產業標為「Electrical Equipment & Parts」；supply_chains 登記的角色為「connectors 連接器 / 纜線 車用 / 工業連接器小型股」— 跟題材看起來不符，請人工確認（可能 Gemini 劃錯，也可能資料源標籤過時）",
-      "context": {
-        "symbol": "3092",
-        "theme": "AI 高速連接器與線束",
-        "industry": "Electrical Equipment & Parts",
-        "sector": "Industrials",
-        "sc_roles": "connectors 連接器 / 纜線 車用 / 工業連接器小型股"
-      },
-      "headline": "3092 鴻碩 (hidden) 被放錯題材",
-      "impact": "Gemini 把 3092 列為「AI 高速連接器與線束」的 lead stock，但這檔實際做的是「connectors 連接器 / 纜線 車用 / 工業連接器小型股」— 跟題材不是同一回事。如果你原本因為「AI 高速連接器與線束」這個題材想買 3092，這個理由不成立。",
-      "next_step": "想布局「AI 高速連接器與線束」→ 同題材的 3665 貿聯-KY (hidden) 才是真的相關股。\n想買 3092 鴻碩 (hidden) → 要從它真正的業務角度（connectors 連接器 / 纜線 車用 / 工業連接器小型股）去找對的題材，不是用「AI 高速連接器與線束」當理由。"
     }
   ],
   "summary": {
     "errors": 1,
-    "warnings": 3,
+    "warnings": 1,
     "infos": 0,
-    "total": 4,
+    "total": 2,
     "suppressed": 0
   }
 }
