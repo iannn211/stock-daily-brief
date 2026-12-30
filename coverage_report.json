@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-29T23:26:05.085236+08:00",
+  "fetched_at": "2026-12-30T22:42:13.410530+08:00",
   "window_days": 7,
   "chain_totals": {
     "ai_pcb": {
@@ -14,7 +14,7 @@
       "ticker_count": 8,
       "unique_count": 8,
       "layer_count": 2,
-      "mentioned_in_window": 7
+      "mentioned_in_window": 6
     },
     "thermal": {
       "title": "AI 散熱 · 氣冷 → 水冷 → 浸沒",
@@ -28,7 +28,7 @@
       "ticker_count": 9,
       "unique_count": 9,
       "layer_count": 3,
-      "mentioned_in_window": 4
+      "mentioned_in_window": 6
     },
     "connectors": {
       "title": "AI 連接器 · 高速互連 + 線束",
@@ -49,14 +49,14 @@
       "ticker_count": 6,
       "unique_count": 6,
       "layer_count": 2,
-      "mentioned_in_window": 1
+      "mentioned_in_window": 0
     },
     "robotics": {
       "title": "機器人 / 自動化 · 人形 + 產業自動化",
       "ticker_count": 7,
       "unique_count": 7,
       "layer_count": 2,
-      "mentioned_in_window": 1
+      "mentioned_in_window": 4
     },
     "semiconductor_eq": {
       "title": "半導體設備 · 晶圓廠資本支出鏈",
@@ -75,36 +75,36 @@
   },
   "added_from_chains": [],
   "news_frequency": {
-    "2330": 88,
-    "0050": 81,
+    "2330": 96,
+    "0050": 87,
     "2027": 64,
-    "5607": 56,
-    "3081": 40,
-    "3665": 35,
+    "5607": 62,
+    "3081": 39,
     "3017": 33,
-    "3324": 25,
-    "6173": 24,
-    "3037": 21,
+    "3324": 26,
+    "6173": 25,
+    "3665": 22,
     "8155": 21,
-    "2317": 19,
-    "0056": 17,
-    "3042": 14,
+    "0056": 19,
+    "3037": 17,
+    "8299": 16,
+    "2317": 16,
+    "3338": 14,
+    "3653": 13,
     "2303": 12,
-    "6526": 11,
-    "3653": 11,
+    "3715": 10,
+    "3042": 10,
+    "00919": 9,
     "2028": 9,
-    "3338": 9,
-    "2454": 8,
-    "8299": 8,
     "2368": 8,
-    "00919": 7,
-    "2327": 7,
-    "3715": 7,
-    "00981A": 6,
+    "2454": 7,
+    "2035": 7,
+    "2492": 7,
+    "8431": 6,
     "3234": 6,
-    "2891": 5,
-    "3036": 5,
-    "00878": 4
+    "3026": 6,
+    "2327": 5,
+    "4566": 5
   },
   "missing_from_chains": [
     {
@@ -117,28 +117,35 @@
     {
       "symbol": "5607",
       "name": "遠雄港",
-      "mentions": 56,
+      "mentions": 62,
       "in_portfolio": false,
       "in_chains": false
     },
     {
       "symbol": "0056",
       "name": "元大高股息",
-      "mentions": 17,
+      "mentions": 19,
       "in_portfolio": false,
       "in_chains": false
     },
     {
-      "symbol": "6526",
-      "name": "達發",
-      "mentions": 11,
+      "symbol": "8299",
+      "name": "群聯",
+      "mentions": 16,
       "in_portfolio": false,
       "in_chains": false
     },
     {
       "symbol": "3653",
       "name": "健策",
-      "mentions": 11,
+      "mentions": 13,
+      "in_portfolio": false,
+      "in_chains": false
+    },
+    {
+      "symbol": "00919",
+      "name": "群益台灣精選高息",
+      "mentions": 9,
       "in_portfolio": false,
       "in_chains": false
     },
@@ -150,64 +157,43 @@
       "in_chains": false
     },
     {
-      "symbol": "8299",
-      "name": "群聯",
-      "mentions": 8,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
-      "symbol": "00919",
-      "name": "群益台灣精選高息",
+      "symbol": "2035",
+      "name": "唐榮",
       "mentions": 7,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
-      "symbol": "00981A",
-      "name": "主動統一台股增長",
-      "mentions": 6,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
-      "symbol": "00878",
-      "name": "國泰永續高股息",
-      "mentions": 4,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
-      "symbol": "009816",
-      "name": "凱基台灣TOP50",
-      "mentions": 4,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
-      "symbol": "0052",
-      "name": "富邦科技",
-      "mentions": 4,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
-      "symbol": "1229",
-      "name": "聯華",
-      "mentions": 4,
       "in_portfolio": false,
       "in_chains": false
     },
     {
       "symbol": "8431",
       "name": "匯鑽科",
+      "mentions": 6,
+      "in_portfolio": false,
+      "in_chains": false
+    },
+    {
+      "symbol": "8416",
+      "name": "實威",
       "mentions": 4,
       "in_portfolio": false,
       "in_chains": false
     },
     {
-      "symbol": "3045",
-      "name": "台灣大",
+      "symbol": "6865",
+      "name": "偉康科技",
+      "mentions": 4,
+      "in_portfolio": false,
+      "in_chains": false
+    },
+    {
+      "symbol": "00981A",
+      "name": "主動統一台股增長",
+      "mentions": 4,
+      "in_portfolio": false,
+      "in_chains": false
+    },
+    {
+      "symbol": "2233",
+      "name": "宇隆",
       "mentions": 4,
       "in_portfolio": false,
       "in_chains": false
@@ -220,13 +206,6 @@
       "in_chains": false
     },
     {
-      "symbol": "2035",
-      "name": "唐榮",
-      "mentions": 3,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
       "symbol": "2065",
       "name": "世豐",
       "mentions": 3,
@@ -234,15 +213,36 @@
       "in_chains": false
     },
     {
-      "symbol": "6432",
-      "name": "今展科",
+      "symbol": "2025",
+      "name": "千興",
       "mentions": 2,
       "in_portfolio": false,
       "in_chains": false
     },
     {
-      "symbol": "2545",
-      "name": "皇翔",
+      "symbol": "6290",
+      "name": "良維",
+      "mentions": 2,
+      "in_portfolio": false,
+      "in_chains": false
+    },
+    {
+      "symbol": "5284",
+      "name": "jpp-KY",
+      "mentions": 2,
+      "in_portfolio": false,
+      "in_chains": false
+    },
+    {
+      "symbol": "6689",
+      "name": "伊雲谷",
+      "mentions": 2,
+      "in_portfolio": false,
+      "in_chains": false
+    },
+    {
+      "symbol": "3029",
+      "name": "零壹",
       "mentions": 2,
       "in_portfolio": false,
       "in_chains": false
