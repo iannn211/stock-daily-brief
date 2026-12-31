@@ -1,39 +1,30 @@
 {
-  "validated_at": "2026-12-30T22:47:47.292154+08:00",
-  "analysis_file": "analyses/2026-12-30.json",
-  "analysis_date": "2026-12-30",
+  "validated_at": "2026-12-31T22:58:58.135728+08:00",
+  "analysis_file": "analyses/2026-12-31.json",
+  "analysis_date": "2026-12-31",
   "analysis_model": "gemini-2.5-flash",
   "issues": [
     {
       "severity": "error",
-      "category": "ticker-not-in-data",
-      "location": "budget_allocation.allocations[5]",
-      "message": "配置建議的代號 CASH (保留現金 / 定期定額 0050) 本站無資料，價格與基本面無法核對",
-      "headline": "CASH 本站沒資料",
-      "impact": "這檔沒有本站的價格/基本面資料，Gemini 講的數字無法核對。",
-      "next_step": "想跟進 CASH → 去 inspect.html?sym=CASH 的速查頁 / 財報狗 / Goodinfo 驗證。"
-    },
-    {
-      "severity": "error",
       "category": "budget-overflow",
       "location": "budget_allocation",
-      "message": "配置加總 NT$25,000 超過預算 NT$5,000（差 NT$20,000）",
+      "message": "配置加總 NT$30,000 超過預算 NT$5,000（差 NT$25,000）",
       "context": {
         "budget": 5000,
-        "total_cost": 25000.0
+        "total_cost": 30000.0
       },
       "headline": "配置金額超過你的預算",
-      "impact": "Gemini 的 allocations 加總 NT$25,000 > 預算 NT$5,000，代表要全買得多湊 NT$20,000。",
+      "impact": "Gemini 的 allocations 加總 NT$30,000 > 預算 NT$5,000，代表要全買得多湊 NT$25,000。",
       "next_step": "若要照原建議執行，挑信心最高的幾檔，讓籃子合計不超過預算。"
     },
     {
       "severity": "warning",
       "category": "budget-unalloc-mismatch",
       "location": "budget_allocation.unallocated_twd",
-      "message": "unallocated_twd 標 NT$5,000，但實際預算 − 配置 = NT$-20,000",
+      "message": "unallocated_twd 標 NT$0，但實際預算 − 配置 = NT$-25,000",
       "context": {
-        "claimed": 5000,
-        "expected": -20000.0
+        "claimed": 0,
+        "expected": -25000.0
       },
       "headline": "unallocated_twd 對不上",
       "impact": "Gemini 標的保留現金數字跟實際差了一些（通常是四捨五入，無害）。",
@@ -41,10 +32,10 @@
     }
   ],
   "summary": {
-    "errors": 2,
+    "errors": 1,
     "warnings": 1,
     "infos": 0,
-    "total": 3,
+    "total": 2,
     "suppressed": 0
   }
 }

@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30T22:42:13.410530+08:00",
+  "fetched_at": "2026-12-31T22:53:45.357653+08:00",
   "window_days": 7,
   "chain_totals": {
     "ai_pcb": {
@@ -7,7 +7,7 @@
       "ticker_count": 23,
       "unique_count": 23,
       "layer_count": 6,
-      "mentioned_in_window": 12
+      "mentioned_in_window": 11
     },
     "optics_cpo": {
       "title": "光通訊 / CPO · 2026 夢階段題材",
@@ -21,7 +21,7 @@
       "ticker_count": 6,
       "unique_count": 6,
       "layer_count": 2,
-      "mentioned_in_window": 5
+      "mentioned_in_window": 3
     },
     "ai_server": {
       "title": "AI 伺服器 · ODM / 系統組裝",
@@ -35,7 +35,7 @@
       "ticker_count": 4,
       "unique_count": 4,
       "layer_count": 1,
-      "mentioned_in_window": 3
+      "mentioned_in_window": 2
     },
     "passives": {
       "title": "AI 被動元件 · MLCC / 電感 / 電阻",
@@ -75,70 +75,77 @@
   },
   "added_from_chains": [],
   "news_frequency": {
-    "2330": 96,
-    "0050": 87,
-    "2027": 64,
-    "5607": 62,
-    "3081": 39,
-    "3017": 33,
-    "3324": 26,
-    "6173": 25,
-    "3665": 22,
-    "8155": 21,
-    "0056": 19,
-    "3037": 17,
-    "8299": 16,
-    "2317": 16,
-    "3338": 14,
-    "3653": 13,
+    "2330": 92,
+    "0050": 89,
+    "2027": 83,
+    "5607": 70,
+    "3081": 30,
+    "8299": 27,
+    "8155": 24,
+    "3037": 21,
+    "3017": 21,
+    "3324": 18,
+    "0056": 17,
+    "2317": 17,
+    "3653": 16,
+    "6173": 16,
+    "3042": 14,
     "2303": 12,
-    "3715": 10,
-    "3042": 10,
+    "3715": 12,
+    "2028": 11,
+    "2603": 10,
+    "1303": 10,
+    "3665": 10,
     "00919": 9,
-    "2028": 9,
+    "2454": 9,
+    "3234": 9,
     "2368": 8,
-    "2454": 7,
-    "2035": 7,
+    "3036": 7,
     "2492": 7,
-    "8431": 6,
-    "3234": 6,
-    "3026": 6,
-    "2327": 5,
-    "4566": 5
+    "3338": 7,
+    "6488": 6,
+    "2891": 6
   },
   "missing_from_chains": [
     {
       "symbol": "2027",
       "name": "大成鋼",
-      "mentions": 64,
+      "mentions": 83,
       "in_portfolio": false,
       "in_chains": false
     },
     {
       "symbol": "5607",
       "name": "遠雄港",
-      "mentions": 62,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
-      "symbol": "0056",
-      "name": "元大高股息",
-      "mentions": 19,
+      "mentions": 70,
       "in_portfolio": false,
       "in_chains": false
     },
     {
       "symbol": "8299",
       "name": "群聯",
-      "mentions": 16,
+      "mentions": 27,
+      "in_portfolio": false,
+      "in_chains": false
+    },
+    {
+      "symbol": "0056",
+      "name": "元大高股息",
+      "mentions": 17,
       "in_portfolio": false,
       "in_chains": false
     },
     {
       "symbol": "3653",
       "name": "健策",
-      "mentions": 13,
+      "mentions": 16,
+      "in_portfolio": false,
+      "in_chains": false
+    },
+    {
+      "symbol": "2028",
+      "name": "威致",
+      "mentions": 11,
       "in_portfolio": false,
       "in_chains": false
     },
@@ -150,43 +157,22 @@
       "in_chains": false
     },
     {
-      "symbol": "2028",
-      "name": "威致",
-      "mentions": 9,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
       "symbol": "2035",
       "name": "唐榮",
-      "mentions": 7,
+      "mentions": 5,
       "in_portfolio": false,
       "in_chains": false
     },
     {
       "symbol": "8431",
       "name": "匯鑽科",
-      "mentions": 6,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
-      "symbol": "8416",
-      "name": "實威",
       "mentions": 4,
       "in_portfolio": false,
       "in_chains": false
     },
     {
-      "symbol": "6865",
-      "name": "偉康科技",
-      "mentions": 4,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
-      "symbol": "00981A",
-      "name": "主動統一台股增長",
+      "symbol": "1231",
+      "name": "聯華食",
       "mentions": 4,
       "in_portfolio": false,
       "in_chains": false
@@ -206,43 +192,22 @@
       "in_chains": false
     },
     {
-      "symbol": "2065",
-      "name": "世豐",
-      "mentions": 3,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
-      "symbol": "2025",
-      "name": "千興",
+      "symbol": "8416",
+      "name": "實威",
       "mentions": 2,
       "in_portfolio": false,
       "in_chains": false
     },
     {
-      "symbol": "6290",
-      "name": "良維",
+      "symbol": "6865",
+      "name": "偉康科技",
       "mentions": 2,
       "in_portfolio": false,
       "in_chains": false
     },
     {
-      "symbol": "5284",
-      "name": "jpp-KY",
-      "mentions": 2,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
-      "symbol": "6689",
-      "name": "伊雲谷",
-      "mentions": 2,
-      "in_portfolio": false,
-      "in_chains": false
-    },
-    {
-      "symbol": "3029",
-      "name": "零壹",
+      "symbol": "5011",
+      "name": "久陽",
       "mentions": 2,
       "in_portfolio": false,
       "in_chains": false
